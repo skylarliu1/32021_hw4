@@ -1,0 +1,5 @@
+scenario,RMSE,MAE,R2,mean_pred,drifted_cols,drift_share,drift_medIncome,drift_povertyPercent,drift_AvgHouseholdSize,drift_prediction,drifted_medIncome,drifted_povertyPercent,drifted_AvgHouseholdSize,drifted_prediction
+baseline_test,19.038,13.99,0.557,179.57,0,0.0,0.075,0.058,0.038,0.079,False,False,False,False
+instance1_A,21.067,16.171,0.458,185.83,2,0.062,3.386,0.058,0.038,0.319,True,False,False,True
+instance2_A_B,22.417,17.556,0.386,188.52,3,0.094,3.386,3.179,0.038,0.435,True,True,False,True
+instance3_A_B_C,21.761,16.892,0.421,186.22,4,0.125,3.386,3.179,4.638,0.337,True,True,True,True

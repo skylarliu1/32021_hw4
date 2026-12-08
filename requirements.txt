@@ -1,0 +1,4 @@
+evidently==0.7.23
+scikit-learn>=1.5
+pandas<3
+numpy
